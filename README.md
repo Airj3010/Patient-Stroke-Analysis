@@ -1,7 +1,5 @@
-# Deep Learning Project 1 — Healthcare Risk Prediction with Neural Networks
-## Predicting Stroke Risk in Patients
-
-**Team:** Shubhendu Banerjee · Atharva · Farhan  
+# Deep Learning Project  Healthcare Risk Prediction with Neural Networks
+## Predicting Stroke Risk in Patients 
 **Dataset:** [Stroke Prediction Dataset](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset) — 5,110 patients, 12 features  
 **Framework:** TensorFlow/Keras + scikit-learn  
 
