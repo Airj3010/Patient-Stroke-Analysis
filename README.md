@@ -130,7 +130,4 @@ For academic use only. Dataset sourced from Kaggle (CC BY 4.0).
 
 
 
-## Team Skywalker
-## Atharva Shekharr Jadhav 100005845
-## Farhan Siddique 100006978
-## Shubhendu Banerjee 100005389
+
